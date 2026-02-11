@@ -1,0 +1,20 @@
+CREATE TABLE patients (
+    patient_id INTEGER PRIMARY KEY,
+    age INTEGER,
+    gender TEXT,
+    city TEXT
+);
+
+CREATE TABLE doctors (
+    doctor_id INTEGER PRIMARY KEY,
+    specialization TEXT
+);
+
+CREATE TABLE appointments (
+    appointment_id INTEGER PRIMARY KEY,
+    patient_id INTEGER,
+    doctor_id INTEGER,
+    appointment_date DATE,
+    status TEXT,
+    consultation_fee INTEGER
+);
